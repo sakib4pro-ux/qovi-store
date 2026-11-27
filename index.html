@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="QOVI BD — modern men's fashion. Discover premium everyday essentials.">
+  <title>QOVI BD — Men's Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">QOVI BD — EVERYDAY STYLE, REDEFINED</div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">QOVI<span>BD</span></a>
+    <nav><a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+    <button class="cart-trigger" id="cart-open" aria-label="Open cart">BAG <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE NEW SEASON / 2026</p>
+        <h1>STYLE THAT<br><em>SPEAKS.</em></h1>
+        <p class="hero-sub">Modern essentials for the everyday. Discover the latest from QOVI BD.</p>
+        <a class="button button-light" href="#shop">EXPLORE COLLECTION <span>↗</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-art-label">QOVI / NEW DROP</div>
+        <div class="hero-circle">Q</div>
+        <div class="hero-art-bottom">LESS, BUT BETTER.<br>MADE FOR EVERY DAY.</div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOU</p><h2>THE COLLECTION</h2></div>
+        <p class="muted">A considered selection of everyday pieces.</p>
+      </div>
+      <div class="filter-row">
+        <button class="filter active" data-category="All">ALL</button>
+        <button class="filter" data-category="Hoodies">HOODIES</button>
+        <button class="filter" data-category="T-Shirts">T-SHIRTS</button>
+        <button class="filter" data-category="Other">OTHER</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <div class="empty-state">Loading collection…</div>
+      </div>
+    </section>
+
+    <section class="brand-strip" id="about">
+      <p class="eyebrow">THE QOVI STANDARD</p>
+      <h2>GOOD STYLE.<br><em>NO NOISE.</em></h2>
+      <p>Thoughtful everyday fashion, selected for comfort and confidence.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="wordmark footer-mark" href="#">QOVI<span>BD</span></a>
+    <p>Modern men's fashion. Bangladesh.</p>
+    <p class="copyright">© <span id="year"></span> QOVI BD. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <div class="overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h2>YOUR BAG</h2><button id="cart-close" class="icon-button" aria-label="Close cart">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="muted">Your bag is empty.</p></div>
+    <div class="cart-footer">
+      <div class="total-line"><span>Subtotal</span><strong id="cart-total">৳0</strong></div>
+      <button class="button button-dark full" id="checkout-button">ORDER VIA WHATSAPP</button>
+      <p class="tiny muted">You'll confirm your order directly through WhatsApp. No online payment required.</p>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="product-modal">
+    <div class="product-modal">
+      <button class="modal-close icon-button" id="modal-close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+</body>
+</html>
